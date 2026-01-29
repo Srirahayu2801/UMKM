@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nusantara Wear | UMKM Fashion</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <div class="container">
+        <nav>
+            <div class="logo">Fashion <span>Rara</span></div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#products">Produk</a></li>
+                <li><a href="#contact">Kontak</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </nav>
+    </div>
+</header>
+
+<section id="home">
+    <div class="hero container">
+        <h1>Fashion Lokal<br>Trendy & Elegan</h1>
+        <p>Dukung UMKM Fashion Indonesia</p>
+        <a href="#products" class="btn">Belanja Sekarang</a>
+    </div>
+</section>
+
+<section id="products" class="section">
+    <h2 class="title">Produk Unggulan</h2>
+
+    <div class="container product-grid">
+        <div class="product-card">
+            <img src="img/Batik Modern.jpg">
+            <h3>Batik Modern</h3>
+            <p>Rp 250.000</p>
+            <button onclick="addToCart('Batik Modern')">Tambah</button>
+        </div>
+
+        <div class="product-card">
+            <img src="img/Hoodie Lokal.jpeg">
+            <h3>Hoodie Lokal</h3>
+            <p>Rp 180.000</p>
+            <button onclick="addToCart('Hoodie Lokal')">Tambah</button>
+        </div>
+
+        <div class="product-card">
+            <img src="img/Jeans Handmade.jpg">
+            <h3>Jeans Handmade</h3>
+            <p>Rp 320.000</p>
+            <button onclick="addToCart('Jeans Handmade')">Tambah</button>
+        </div>
+    </div>
+</section>
+
+<section id="contact" class="section dark">
+    <h2 class="title light">Hubungi Kami</h2>
+
+    <form id="contactForm" class="container form">
+        <input type="text" placeholder="Nama Lengkap" required>
+        <input type="email" placeholder="Email" required>
+        <textarea rows="5" placeholder="Pesan" required></textarea>
+        <button type="submit">Kirim Pesan</button>
+    </form>
+</section>
+
+<footer>
+    <p>&copy; 2026 Nusantara Wear | UMKM Fashion</p>
+</footer>
+
+<div id="toast" class="toast">Berhasil</div>
+
+<!-- FIREBASE -->
+<script type="module">
+    import { initializeApp } from "https://www.gstatic.com/firebasejs/10.7.1/firebase-app.js";
+
+    const firebaseConfig = {
+        apiKey: "ISI_API_KEY_KAMU",
+        authDomain: "project-id.firebaseapp.com",
+        projectId: "project-id",
+        storageBucket: "project-id.appspot.com",
+        messagingSenderId: "XXXX",
+        appId: "XXXX"
+    };
+
+    window.firebaseApp = initializeApp(firebaseConfig);
+</script>
+
+<script type="module" src="script.js"></script>
+</body>
+</html>
